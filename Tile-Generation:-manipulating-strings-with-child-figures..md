@@ -22,3 +22,7 @@ Next the function updates the background color of the different boxes. Each numb
 * I use a switch here to explicitly define the 3 options to use
 * To change the colors, call the children and select the BackgroundColor attribute. It looks like "childs(x).BackgroundColor" 
 * If you notice, all of the selectors for children are just attributes that can be assigned in uicontrol creation. 
+
+Congrats! You've reached the end of this guide. I won't go over the actual game logic file because 1: its like over 300 lines or something and 2: It won't cover anything new. 
+
+I hope this guide has been useful. Please don't just copy my code! I don't need to get in trouble with GT for ethics violations. 
